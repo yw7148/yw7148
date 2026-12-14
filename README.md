@@ -4,6 +4,8 @@
 
 > 시스템이 바뀌어도, 사용자가 받아야 할 가치가 이어지는 것을 가장 중요하게 생각합니다.
 
+[Portfolio](https://youngwon.me) · [Blog](https://blog.youngwon.me) · [DevHub](https://devhub.youngwon.me) · [이메일](mailto:yw7148@naver.com)
+
 ## 대표 작업
 
 | 서비스 · 작업 | 이런 내용을 볼 수 있어요 | 공개 소스 |
@@ -15,7 +17,7 @@
 
 ## 함께 만들고 학습한 프로젝트
 
-- **AI 이력서 관리 서비스** · 항해 AI 해커톤에서 이력서 업로드와 분석 기능을 만들었습니다. [백엔드](https://github.com/hanghae-plus-AI/AI-hackathon-3-BE) · [프론트엔드](https://github.com/hanghae-plus-AI/AI-hackathon-3-FE)
+- **AI 이력서 관리 서비스:** 항해 AI 해커톤 우승 프로젝트입니다. 이력서 업로드와 분석 기능을 만들었습니다. [백엔드](https://github.com/hanghae-plus-AI/AI-hackathon-3-BE) · [프론트엔드](https://github.com/hanghae-plus-AI/AI-hackathon-3-FE)
 - **콘서트 예약 시스템(교육 프로젝트)** · 동시성 제어, Redis 대기열, DB 인덱싱과 부하 테스트를 실습했습니다. [저장소](https://github.com/YoungWonBackendStudy/HHPlus-Concert-Reservation) · [부하 테스트 기록](https://github.com/YoungWonBackendStudy/HHPlus-Concert-Reservation/blob/main/document/load-test.md)
 
 ## 글로 남기는 고민
@@ -29,9 +31,7 @@
 ## 간단한 이력
 
 - **Socra AI (Riiid)** · Backend Engineer · 2025.01–현재
-- **CJ제일제당** · IT 개발 연구원 · 2022.01–2024.12
-
-[이메일](mailto:youngwon@youngwon.me)
+- **CJ제일제당** · IT개발 연구원 · 2022.01–2025.01
 
 <details>
 <summary>English</summary>
@@ -41,5 +41,7 @@ I'm Youngwon Kim, a backend engineer. This GitHub brings together the services I
 Portfolio introduces my backend work. Blog covers backend design and operations, and DevHub collects notes on what changed, why, and how I verified it. The project table links to each site and its public source code.
 
 I care most about preserving the value users receive, even when the systems behind it change.
+
+[Portfolio](https://youngwon.me) · [Blog (Korean)](https://blog.youngwon.me) · [DevHub](https://devhub.youngwon.me) · [Email](mailto:yw7148@naver.com)
 
 </details>
