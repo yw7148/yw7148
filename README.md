@@ -13,6 +13,7 @@
 | [Portfolio](https://youngwon.me) | 백엔드 개발 경력과 운영 중인 서비스, 대표 기술 글을 소개합니다. | [Next.js 앱](https://github.com/yw7148/youngwon-frontend/tree/main/apps/portfolio) · [Kotlin/Spring API](https://github.com/yw7148/portfolio) |
 | [Blog](https://blog.youngwon.me) | 트랜잭션 경계, 멱등성, 데이터 이전에서 내린 설계 결정과 검증 과정을 기록합니다. | [Astro 앱](https://github.com/yw7148/blog.youngwon.me) · [Markdown 원고](https://github.com/yw7148/blog.youngwon.me-content/tree/main/posts) |
 | [DevHub](https://devhub.youngwon.me) | 공개 작업 메모에서 변경한 이유와 검증 결과를 읽고 관련 PR이나 글을 볼 수 있습니다. | [React 앱](https://github.com/yw7148/youngwon-frontend/tree/main/apps/devhub) |
+| API 계약 및 SDK | Portfolio는 OpenAPI에서 Kotlin 서버 인터페이스를 생성하고, DevHub는 명세와 SDK에서 생성한 코드로 REST 호출 21개를 대조했습니다. | [Portfolio OpenAPI](https://github.com/yw7148/portfolio/blob/main/src/main/openapi/portfolio-api.yaml) · [DevHub SDK 검증](https://github.com/yw7148/youngwon-frontend/pull/58) |
 | 배포·운영 인프라 | k3s·Argo CD로 서비스를 배포하고 Terraform으로 OCI 컴퓨팅과 데이터베이스를 관리합니다. | [GitOps 설정](https://github.com/yw7148/server) · [Terraform 코드](https://github.com/yw7148/terraform) |
 
 ## 함께 만들고 학습한 프로젝트
